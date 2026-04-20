@@ -1,0 +1,43 @@
+# ROS2 build artifacts
+build/
+install/
+log/
+.colcon/
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.egg-info/
+dist/
+*.egg
+
+# TensorRT / YOLO engine files
+*.engine
+*.onnx
+
+# Model weights (download separately)
+*.pth
+*.pt
+*.bin
+
+# Data directories (local only)
+/data/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Logs
+*.log
+
+# Temporary files
+/tmp/
+*.tmp

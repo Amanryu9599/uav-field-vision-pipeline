@@ -1,0 +1,17 @@
+[console_scripts]
+camera_info_node = pipeline_nodes.camera_info_node:main
+capture_node = pipeline_nodes.capture_node:main
+compositor_node = pipeline_nodes.compositor_node:main
+dashboard_node = pipeline_nodes.dashboard_node:main
+depth_node = pipeline_nodes.depth_node:main
+gps_node = pipeline_nodes.gps_node:main
+oak_node = pipeline_nodes.oak_node:main
+odm_node = pipeline_nodes.odm_node:main
+pointcloud_node = pipeline_nodes.pointcloud_node:main
+power_node = pipeline_nodes.power_node:main
+qc_node = pipeline_nodes.qc_node:main
+rtsp_server_node = pipeline_nodes.rtsp_server_node:main
+thermal_node = pipeline_nodes.thermal_node:main
+thermal_simulator = pipeline_nodes.thermal_simulator:main
+yolo_node = pipeline_nodes.yolo_node:main
+

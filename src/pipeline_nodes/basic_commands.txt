@@ -1,0 +1,8 @@
+source ~/ros2_ws/install/setup.bash
+
+#  Launch pipeline mode
+ros2 launch pipeline_nodes pipeline.launch.py
+
+#  In a NEW terminal (Ctrl+Alt+T), trigger GoPro capture
+source ~/ros2_ws/install/setup.bash
+ros2 topic pub /capture/trigger std_msgs/msg/Bool '{data: true}' --once

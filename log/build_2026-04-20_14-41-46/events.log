@@ -1,0 +1,140 @@
+[0.000000] (-) TimerEvent: {}
+[0.001106] (pipeline_nodes) JobQueued: {'identifier': 'pipeline_nodes', 'dependencies': OrderedDict()}
+[0.001715] (pipeline_nodes) JobStarted: {'identifier': 'pipeline_nodes'}
+[0.099267] (-) TimerEvent: {}
+[0.200092] (-) TimerEvent: {}
+[0.301146] (-) TimerEvent: {}
+[0.402483] (-) TimerEvent: {}
+[0.503264] (-) TimerEvent: {}
+[0.603849] (-) TimerEvent: {}
+[0.704543] (-) TimerEvent: {}
+[0.805185] (-) TimerEvent: {}
+[0.905768] (-) TimerEvent: {}
+[1.006372] (-) TimerEvent: {}
+[1.106959] (-) TimerEvent: {}
+[1.207555] (-) TimerEvent: {}
+[1.308210] (-) TimerEvent: {}
+[1.408868] (-) TimerEvent: {}
+[1.509466] (-) TimerEvent: {}
+[1.610083] (-) TimerEvent: {}
+[1.710702] (-) TimerEvent: {}
+[1.812311] (-) TimerEvent: {}
+[1.913012] (-) TimerEvent: {}
+[1.995591] (pipeline_nodes) Command: {'cmd': ['/usr/bin/python3', '-W', 'ignore:setup.py install is deprecated', '-W', 'ignore:easy_install command is deprecated', 'setup.py', 'egg_info', '--egg-base', '../../build/pipeline_nodes', 'build', '--build-base', '/home/rmb/ros2_ws/build/pipeline_nodes/build', 'install', '--record', '/home/rmb/ros2_ws/build/pipeline_nodes/install.log', '--single-version-externally-managed', 'install_data'], 'cwd': '/home/rmb/ros2_ws/src/pipeline_nodes', 'env': {'OPENBLAS_CORETYPE': 'ARMV8', 'LESSOPEN': '| /usr/bin/lesspipe %s', 'LANGUAGE': 'en_IN:en', 'USER': 'rmb', 'XDG_SESSION_TYPE': 'x11', 'SHLVL': '2', 'LD_LIBRARY_PATH': '/usr/lib/aarch64-linux-gnu/nvidia:/usr/local/cuda-12.6/lib64:/usr/local/cuda-12.6/targets/aarch64-linux/lib:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/aarch64-linux-gnu:/opt/ros/humble/lib', 'HOME': '/home/rmb', 'OLDPWD': '/home/rmb', 'DESKTOP_SESSION': 'ubuntu', 'JETSON_L4T': '36.4.7', 'ROS_PYTHON_VERSION': '3', 'GNOME_SHELL_SESSION_MODE': 'ubuntu', 'GTK_MODULES': 'gail:atk-bridge', 'JETSON_MODEL': 'NVIDIA Jetson Orin Nano Engineering Reference Developer Kit Super', 'SYSTEMD_EXEC_PID': '223119', 'DBUS_SESSION_BUS_ADDRESS': 'unix:path=/run/user/1000/bus', 'COLORTERM': 'truecolor', 'IM_CONFIG_PHASE': '1', 'COLCON_PREFIX_PATH': '/home/rmb/ros2_ws/install', 'ROS_DISTRO': 'humble', 'GTK_IM_MODULE': 'ibus', 'LOGNAME': 'rmb', 'JETSON_MODULE': 'NVIDIA Jetson Orin Nano (Developer kit)', 'JETSON_SERIAL_NUMBER': '1424125055272', 'IGN_GAZEBO_MODEL_PATH': '/opt/ros/humble/share', '_': '/usr/bin/colcon', 'ROS_VERSION': '2', 'XDG_SESSION_CLASS': 'user', 'USERNAME': 'rmb', 'TERM': 'xterm-256color', 'GAZEBO_MODEL_PATH': '/opt/ros/humble/share', 'GNOME_DESKTOP_SESSION_ID': 'this-is-deprecated', 'ROS_LOCALHOST_ONLY': '0', 'WINDOWPATH': '2', 'PATH': '/opt/ros/humble/bin:/usr/local/cuda/bin:/home/rmb/.local/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/snap/bin:/path/to/ouster-cli', 'SESSION_MANAGER': 'local/rmb-desktop:@/tmp/.ICE-unix/2729,unix/rmb-desktop:/tmp/.ICE-unix/2729', 'XDG_MENU_PREFIX': 'gnome-', 'GNOME_TERMINAL_SCREEN': '/org/gnome/Terminal/screen/af0559e7_d136_4f17_8b28_dd3d34040309', 'XDG_RUNTIME_DIR': '/run/user/1000', 'DISPLAY': ':1', 'LD_PRELOAD': '/usr/lib/aarch64-linux-gnu/nvidia/libcuda.so.1', 'LANG': 'en_US.UTF-8', 'XDG_CURRENT_DESKTOP': 'ubuntu:GNOME', 'XMODIFIERS': '@im=ibus', 'XDG_SESSION_DESKTOP': 'ubuntu', 'XAUTHORITY': '/run/user/1000/gdm/Xauthority', 'LS_COLORS': 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:', 'JETSON_SOC': 'tegra234', 'GNOME_TERMINAL_SERVICE': ':1.416', 'SSH_AGENT_LAUNCHER': 'gnome-keyring', 'SSH_AUTH_SOCK': '/run/user/1000/keyring/ssh', 'ROS_DOMAIN_ID': '0', 'AMENT_PREFIX_PATH': '/home/rmb/ros2_ws/install/pipeline_nodes:/opt/ros/humble', 'SHELL': '/bin/bash', 'QT_ACCESSIBILITY': '1', 'GDMSESSION': 'ubuntu', 'LESSCLOSE': '/usr/bin/lesspipe %s %s', 'IGN_GAZEBO_RESOURCE_PATH': '/opt/ros/humble/share', 'GPG_AGENT_INFO': '/run/user/1000/gnupg/S.gpg-agent:0:1', 'GAZEBO_RESOURCE_PATH': '/opt/ros/humble/share', 'QT_IM_MODULE': 'ibus', 'JETSON_CUDA_ARCH_BIN': '8.7', 'PWD': '/home/rmb/ros2_ws/build/pipeline_nodes', 'LC_ALL': 'en_US.UTF-8', 'CUDA_HOME': '/usr/local/cuda-12.6', 'XDG_CONFIG_DIRS': '/etc/xdg/xdg-ubuntu:/etc/xdg', 'XDG_DATA_DIRS': '/usr/share/ubuntu:/usr/share/gnome:/usr/local/share/:/usr/share/:/var/lib/snapd/desktop', 'PYTHONPATH': '/home/rmb/ros2_ws/build/pipeline_nodes/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/rmb/ros2_ws/install/pipeline_nodes/lib/python3.10/site-packages:/home/rmb/ros2_ws/build/pipeline_nodes:/home/rmb/ros2_ws/install/pipeline_nodes/lib/python3.10/site-packages:/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages', 'COLCON': '1', 'VTE_VERSION': '6800', 'JETSON_JETPACK': '', 'JETSON_P_NUMBER': 'p3767-0005'}, 'shell': False}
+[2.013176] (-) TimerEvent: {}
+[2.114053] (-) TimerEvent: {}
+[2.214789] (-) TimerEvent: {}
+[2.315384] (-) TimerEvent: {}
+[2.415972] (-) TimerEvent: {}
+[2.516612] (-) TimerEvent: {}
+[2.617225] (-) TimerEvent: {}
+[2.649184] (pipeline_nodes) StdoutLine: {'line': b'running egg_info\n'}
+[2.650266] (pipeline_nodes) StdoutLine: {'line': b'creating ../../build/pipeline_nodes/pipeline_nodes.egg-info\n'}
+[2.651084] (pipeline_nodes) StdoutLine: {'line': b'writing ../../build/pipeline_nodes/pipeline_nodes.egg-info/PKG-INFO\n'}
+[2.652278] (pipeline_nodes) StdoutLine: {'line': b'writing dependency_links to ../../build/pipeline_nodes/pipeline_nodes.egg-info/dependency_links.txt\n'}
+[2.652857] (pipeline_nodes) StdoutLine: {'line': b'writing entry points to ../../build/pipeline_nodes/pipeline_nodes.egg-info/entry_points.txt\n'}
+[2.653306] (pipeline_nodes) StdoutLine: {'line': b'writing requirements to ../../build/pipeline_nodes/pipeline_nodes.egg-info/requires.txt\n'}
+[2.653492] (pipeline_nodes) StdoutLine: {'line': b'writing top-level names to ../../build/pipeline_nodes/pipeline_nodes.egg-info/top_level.txt\n'}
+[2.653793] (pipeline_nodes) StdoutLine: {'line': b"writing manifest file '../../build/pipeline_nodes/pipeline_nodes.egg-info/SOURCES.txt'\n"}
+[2.658097] (pipeline_nodes) StdoutLine: {'line': b"reading manifest file '../../build/pipeline_nodes/pipeline_nodes.egg-info/SOURCES.txt'\n"}
+[2.659677] (pipeline_nodes) StdoutLine: {'line': b"writing manifest file '../../build/pipeline_nodes/pipeline_nodes.egg-info/SOURCES.txt'\n"}
+[2.660025] (pipeline_nodes) StdoutLine: {'line': b'running build\n'}
+[2.660227] (pipeline_nodes) StdoutLine: {'line': b'running build_py\n'}
+[2.660491] (pipeline_nodes) StdoutLine: {'line': b'creating /home/rmb/ros2_ws/build/pipeline_nodes/build\n'}
+[2.660834] (pipeline_nodes) StdoutLine: {'line': b'creating /home/rmb/ros2_ws/build/pipeline_nodes/build/lib\n'}
+[2.661064] (pipeline_nodes) StdoutLine: {'line': b'creating /home/rmb/ros2_ws/build/pipeline_nodes/build/lib/pipeline_nodes\n'}
+[2.661401] (pipeline_nodes) StdoutLine: {'line': b'copying pipeline_nodes/qc_node.py -> /home/rmb/ros2_ws/build/pipeline_nodes/build/lib/pipeline_nodes\n'}
+[2.661705] (pipeline_nodes) StdoutLine: {'line': b'copying pipeline_nodes/__init__.py -> /home/rmb/ros2_ws/build/pipeline_nodes/build/lib/pipeline_nodes\n'}
+[2.661941] (pipeline_nodes) StdoutLine: {'line': b'copying pipeline_nodes/pointcloud_node.py -> /home/rmb/ros2_ws/build/pipeline_nodes/build/lib/pipeline_nodes\n'}
+[2.662210] (pipeline_nodes) StdoutLine: {'line': b'copying pipeline_nodes/rtsp_server_node.py -> /home/rmb/ros2_ws/build/pipeline_nodes/build/lib/pipeline_nodes\n'}
+[2.662472] (pipeline_nodes) StdoutLine: {'line': b'copying pipeline_nodes/thermal_node.py -> /home/rmb/ros2_ws/build/pipeline_nodes/build/lib/pipeline_nodes\n'}
+[2.662704] (pipeline_nodes) StdoutLine: {'line': b'copying pipeline_nodes/odm_node.py -> /home/rmb/ros2_ws/build/pipeline_nodes/build/lib/pipeline_nodes\n'}
+[2.662979] (pipeline_nodes) StdoutLine: {'line': b'copying pipeline_nodes/thermal_simulator.py -> /home/rmb/ros2_ws/build/pipeline_nodes/build/lib/pipeline_nodes\n'}
+[2.663241] (pipeline_nodes) StdoutLine: {'line': b'copying pipeline_nodes/dashboard_node.py -> /home/rmb/ros2_ws/build/pipeline_nodes/build/lib/pipeline_nodes\n'}
+[2.663560] (pipeline_nodes) StdoutLine: {'line': b'copying pipeline_nodes/gps_node.py -> /home/rmb/ros2_ws/build/pipeline_nodes/build/lib/pipeline_nodes\n'}
+[2.663760] (pipeline_nodes) StdoutLine: {'line': b'copying pipeline_nodes/compositor_node.py -> /home/rmb/ros2_ws/build/pipeline_nodes/build/lib/pipeline_nodes\n'}
+[2.664040] (pipeline_nodes) StdoutLine: {'line': b'copying pipeline_nodes/oak_node.py -> /home/rmb/ros2_ws/build/pipeline_nodes/build/lib/pipeline_nodes\n'}
+[2.664342] (pipeline_nodes) StdoutLine: {'line': b'copying pipeline_nodes/camera_info_node.py -> /home/rmb/ros2_ws/build/pipeline_nodes/build/lib/pipeline_nodes\n'}
+[2.664618] (pipeline_nodes) StdoutLine: {'line': b'copying pipeline_nodes/yolo_node.py -> /home/rmb/ros2_ws/build/pipeline_nodes/build/lib/pipeline_nodes\n'}
+[2.664852] (pipeline_nodes) StdoutLine: {'line': b'copying pipeline_nodes/depth_node.py -> /home/rmb/ros2_ws/build/pipeline_nodes/build/lib/pipeline_nodes\n'}
+[2.665116] (pipeline_nodes) StdoutLine: {'line': b'copying pipeline_nodes/power_node.py -> /home/rmb/ros2_ws/build/pipeline_nodes/build/lib/pipeline_nodes\n'}
+[2.665350] (pipeline_nodes) StdoutLine: {'line': b'copying pipeline_nodes/capture_node.py -> /home/rmb/ros2_ws/build/pipeline_nodes/build/lib/pipeline_nodes\n'}
+[2.666294] (pipeline_nodes) StdoutLine: {'line': b'running install\n'}
+[2.667237] (pipeline_nodes) StdoutLine: {'line': b'running install_lib\n'}
+[2.669400] (pipeline_nodes) StdoutLine: {'line': b'creating /home/rmb/ros2_ws/install/pipeline_nodes/lib/python3.10/site-packages/pipeline_nodes\n'}
+[2.669779] (pipeline_nodes) StdoutLine: {'line': b'copying /home/rmb/ros2_ws/build/pipeline_nodes/build/lib/pipeline_nodes/qc_node.py -> /home/rmb/ros2_ws/install/pipeline_nodes/lib/python3.10/site-packages/pipeline_nodes\n'}
+[2.670005] (pipeline_nodes) StdoutLine: {'line': b'copying /home/rmb/ros2_ws/build/pipeline_nodes/build/lib/pipeline_nodes/__init__.py -> /home/rmb/ros2_ws/install/pipeline_nodes/lib/python3.10/site-packages/pipeline_nodes\n'}
+[2.671436] (pipeline_nodes) StdoutLine: {'line': b'copying /home/rmb/ros2_ws/build/pipeline_nodes/build/lib/pipeline_nodes/pointcloud_node.py -> /home/rmb/ros2_ws/install/pipeline_nodes/lib/python3.10/site-packages/pipeline_nodes\n'}
+[2.671762] (pipeline_nodes) StdoutLine: {'line': b'copying /home/rmb/ros2_ws/build/pipeline_nodes/build/lib/pipeline_nodes/rtsp_server_node.py -> /home/rmb/ros2_ws/install/pipeline_nodes/lib/python3.10/site-packages/pipeline_nodes\n'}
+[2.672010] (pipeline_nodes) StdoutLine: {'line': b'copying /home/rmb/ros2_ws/build/pipeline_nodes/build/lib/pipeline_nodes/thermal_node.py -> /home/rmb/ros2_ws/install/pipeline_nodes/lib/python3.10/site-packages/pipeline_nodes\n'}
+[2.672213] (pipeline_nodes) StdoutLine: {'line': b'copying /home/rmb/ros2_ws/build/pipeline_nodes/build/lib/pipeline_nodes/odm_node.py -> /home/rmb/ros2_ws/install/pipeline_nodes/lib/python3.10/site-packages/pipeline_nodes\n'}
+[2.672561] (pipeline_nodes) StdoutLine: {'line': b'copying /home/rmb/ros2_ws/build/pipeline_nodes/build/lib/pipeline_nodes/thermal_simulator.py -> /home/rmb/ros2_ws/install/pipeline_nodes/lib/python3.10/site-packages/pipeline_nodes\n'}
+[2.672789] (pipeline_nodes) StdoutLine: {'line': b'copying /home/rmb/ros2_ws/build/pipeline_nodes/build/lib/pipeline_nodes/dashboard_node.py -> /home/rmb/ros2_ws/install/pipeline_nodes/lib/python3.10/site-packages/pipeline_nodes\n'}
+[2.672990] (pipeline_nodes) StdoutLine: {'line': b'copying /home/rmb/ros2_ws/build/pipeline_nodes/build/lib/pipeline_nodes/gps_node.py -> /home/rmb/ros2_ws/install/pipeline_nodes/lib/python3.10/site-packages/pipeline_nodes\n'}
+[2.673396] (pipeline_nodes) StdoutLine: {'line': b'copying /home/rmb/ros2_ws/build/pipeline_nodes/build/lib/pipeline_nodes/compositor_node.py -> /home/rmb/ros2_ws/install/pipeline_nodes/lib/python3.10/site-packages/pipeline_nodes\n'}
+[2.673559] (pipeline_nodes) StdoutLine: {'line': b'copying /home/rmb/ros2_ws/build/pipeline_nodes/build/lib/pipeline_nodes/oak_node.py -> /home/rmb/ros2_ws/install/pipeline_nodes/lib/python3.10/site-packages/pipeline_nodes\n'}
+[2.673694] (pipeline_nodes) StdoutLine: {'line': b'copying /home/rmb/ros2_ws/build/pipeline_nodes/build/lib/pipeline_nodes/camera_info_node.py -> /home/rmb/ros2_ws/install/pipeline_nodes/lib/python3.10/site-packages/pipeline_nodes\n'}
+[2.673819] (pipeline_nodes) StdoutLine: {'line': b'copying /home/rmb/ros2_ws/build/pipeline_nodes/build/lib/pipeline_nodes/yolo_node.py -> /home/rmb/ros2_ws/install/pipeline_nodes/lib/python3.10/site-packages/pipeline_nodes\n'}
+[2.673939] (pipeline_nodes) StdoutLine: {'line': b'copying /home/rmb/ros2_ws/build/pipeline_nodes/build/lib/pipeline_nodes/depth_node.py -> /home/rmb/ros2_ws/install/pipeline_nodes/lib/python3.10/site-packages/pipeline_nodes\n'}
+[2.674056] (pipeline_nodes) StdoutLine: {'line': b'copying /home/rmb/ros2_ws/build/pipeline_nodes/build/lib/pipeline_nodes/power_node.py -> /home/rmb/ros2_ws/install/pipeline_nodes/lib/python3.10/site-packages/pipeline_nodes\n'}
+[2.674173] (pipeline_nodes) StdoutLine: {'line': b'copying /home/rmb/ros2_ws/build/pipeline_nodes/build/lib/pipeline_nodes/capture_node.py -> /home/rmb/ros2_ws/install/pipeline_nodes/lib/python3.10/site-packages/pipeline_nodes\n'}
+[2.674924] (pipeline_nodes) StdoutLine: {'line': b'byte-compiling /home/rmb/ros2_ws/install/pipeline_nodes/lib/python3.10/site-packages/pipeline_nodes/qc_node.py to qc_node.cpython-310.pyc\n'}
+[2.676718] (pipeline_nodes) StdoutLine: {'line': b'byte-compiling /home/rmb/ros2_ws/install/pipeline_nodes/lib/python3.10/site-packages/pipeline_nodes/__init__.py to __init__.cpython-310.pyc\n'}
+[2.677139] (pipeline_nodes) StdoutLine: {'line': b'byte-compiling /home/rmb/ros2_ws/install/pipeline_nodes/lib/python3.10/site-packages/pipeline_nodes/pointcloud_node.py to pointcloud_node.cpython-310.pyc\n'}
+[2.680337] (pipeline_nodes) StdoutLine: {'line': b'byte-compiling /home/rmb/ros2_ws/install/pipeline_nodes/lib/python3.10/site-packages/pipeline_nodes/rtsp_server_node.py to rtsp_server_node.cpython-310.pyc\n'}
+[2.682983] (pipeline_nodes) StdoutLine: {'line': b'byte-compiling /home/rmb/ros2_ws/install/pipeline_nodes/lib/python3.10/site-packages/pipeline_nodes/thermal_node.py to thermal_node.cpython-310.pyc\n'}
+[2.684549] (pipeline_nodes) StdoutLine: {'line': b'byte-compiling /home/rmb/ros2_ws/install/pipeline_nodes/lib/python3.10/site-packages/pipeline_nodes/odm_node.py to odm_node.cpython-310.pyc\n'}
+[2.685955] (pipeline_nodes) StdoutLine: {'line': b'byte-compiling /home/rmb/ros2_ws/install/pipeline_nodes/lib/python3.10/site-packages/pipeline_nodes/thermal_simulator.py to thermal_simulator.cpython-310.pyc\n'}
+[2.688091] (pipeline_nodes) StdoutLine: {'line': b'byte-compiling /home/rmb/ros2_ws/install/pipeline_nodes/lib/python3.10/site-packages/pipeline_nodes/dashboard_node.py to dashboard_node.cpython-310.pyc\n'}
+[2.692000] (pipeline_nodes) StdoutLine: {'line': b'byte-compiling /home/rmb/ros2_ws/install/pipeline_nodes/lib/python3.10/site-packages/pipeline_nodes/gps_node.py to gps_node.cpython-310.pyc\n'}
+[2.693488] (pipeline_nodes) StdoutLine: {'line': b'byte-compiling /home/rmb/ros2_ws/install/pipeline_nodes/lib/python3.10/site-packages/pipeline_nodes/compositor_node.py to compositor_node.cpython-310.pyc\n'}
+[2.695961] (pipeline_nodes) StdoutLine: {'line': b'byte-compiling /home/rmb/ros2_ws/install/pipeline_nodes/lib/python3.10/site-packages/pipeline_nodes/oak_node.py to oak_node.cpython-310.pyc\n'}
+[2.699472] (pipeline_nodes) StdoutLine: {'line': b'byte-compiling /home/rmb/ros2_ws/install/pipeline_nodes/lib/python3.10/site-packages/pipeline_nodes/camera_info_node.py to camera_info_node.cpython-310.pyc\n'}
+[2.702228] (pipeline_nodes) StdoutLine: {'line': b'byte-compiling /home/rmb/ros2_ws/install/pipeline_nodes/lib/python3.10/site-packages/pipeline_nodes/yolo_node.py to yolo_node.cpython-310.pyc\n'}
+[2.702819] (pipeline_nodes) StdoutLine: {'line': b'byte-compiling /home/rmb/ros2_ws/install/pipeline_nodes/lib/python3.10/site-packages/pipeline_nodes/depth_node.py to depth_node.cpython-310.pyc\n'}
+[2.705102] (pipeline_nodes) StdoutLine: {'line': b'byte-compiling /home/rmb/ros2_ws/install/pipeline_nodes/lib/python3.10/site-packages/pipeline_nodes/power_node.py to power_node.cpython-310.pyc\n'}
+[2.705970] (pipeline_nodes) StdoutLine: {'line': b'byte-compiling /home/rmb/ros2_ws/install/pipeline_nodes/lib/python3.10/site-packages/pipeline_nodes/capture_node.py to capture_node.cpython-310.pyc\n'}
+[2.708616] (pipeline_nodes) StdoutLine: {'line': b'running install_data\n'}
+[2.708908] (pipeline_nodes) StdoutLine: {'line': b'creating /home/rmb/ros2_ws/install/pipeline_nodes/share/ament_index\n'}
+[2.709130] (pipeline_nodes) StdoutLine: {'line': b'creating /home/rmb/ros2_ws/install/pipeline_nodes/share/ament_index/resource_index\n'}
+[2.709276] (pipeline_nodes) StdoutLine: {'line': b'creating /home/rmb/ros2_ws/install/pipeline_nodes/share/ament_index/resource_index/packages\n'}
+[2.709483] (pipeline_nodes) StdoutLine: {'line': b'copying resource/pipeline_nodes -> /home/rmb/ros2_ws/install/pipeline_nodes/share/ament_index/resource_index/packages\n'}
+[2.709647] (pipeline_nodes) StdoutLine: {'line': b'copying package.xml -> /home/rmb/ros2_ws/install/pipeline_nodes/share/pipeline_nodes\n'}
+[2.709880] (pipeline_nodes) StdoutLine: {'line': b'creating /home/rmb/ros2_ws/install/pipeline_nodes/share/pipeline_nodes/launch\n'}
+[2.710138] (pipeline_nodes) StdoutLine: {'line': b'copying launch/rviz.launch.py -> /home/rmb/ros2_ws/install/pipeline_nodes/share/pipeline_nodes/launch\n'}
+[2.710413] (pipeline_nodes) StdoutLine: {'line': b'copying launch/pipeline_test.launch.py -> /home/rmb/ros2_ws/install/pipeline_nodes/share/pipeline_nodes/launch\n'}
+[2.710657] (pipeline_nodes) StdoutLine: {'line': b'copying launch/rtabmap.launch.py -> /home/rmb/ros2_ws/install/pipeline_nodes/share/pipeline_nodes/launch\n'}
+[2.710857] (pipeline_nodes) StdoutLine: {'line': b'copying launch/pipeline_slam.launch.py -> /home/rmb/ros2_ws/install/pipeline_nodes/share/pipeline_nodes/launch\n'}
+[2.711026] (pipeline_nodes) StdoutLine: {'line': b'copying launch/slam_lite.launch.py -> /home/rmb/ros2_ws/install/pipeline_nodes/share/pipeline_nodes/launch\n'}
+[2.711309] (pipeline_nodes) StdoutLine: {'line': b'copying launch/pipeline_oak.launch.py -> /home/rmb/ros2_ws/install/pipeline_nodes/share/pipeline_nodes/launch\n'}
+[2.711537] (pipeline_nodes) StdoutLine: {'line': b'copying launch/slam.launch.py -> /home/rmb/ros2_ws/install/pipeline_nodes/share/pipeline_nodes/launch\n'}
+[2.711900] (pipeline_nodes) StdoutLine: {'line': b'copying launch/rviz_slam.launch.py -> /home/rmb/ros2_ws/install/pipeline_nodes/share/pipeline_nodes/launch\n'}
+[2.712130] (pipeline_nodes) StdoutLine: {'line': b'copying launch/pipeline.launch.py -> /home/rmb/ros2_ws/install/pipeline_nodes/share/pipeline_nodes/launch\n'}
+[2.712381] (pipeline_nodes) StdoutLine: {'line': b'creating /home/rmb/ros2_ws/install/pipeline_nodes/share/pipeline_nodes/config\n'}
+[2.712641] (pipeline_nodes) StdoutLine: {'line': b'creating /home/rmb/ros2_ws/install/pipeline_nodes/share/pipeline_nodes/rviz\n'}
+[2.712835] (pipeline_nodes) StdoutLine: {'line': b'copying rviz/slam.rviz -> /home/rmb/ros2_ws/install/pipeline_nodes/share/pipeline_nodes/rviz\n'}
+[2.713095] (pipeline_nodes) StdoutLine: {'line': b'copying rviz/pipeline.rviz -> /home/rmb/ros2_ws/install/pipeline_nodes/share/pipeline_nodes/rviz\n'}
+[2.713363] (pipeline_nodes) StdoutLine: {'line': b'running install_egg_info\n'}
+[2.717311] (-) TimerEvent: {}
+[2.718256] (pipeline_nodes) StdoutLine: {'line': b'Copying ../../build/pipeline_nodes/pipeline_nodes.egg-info to /home/rmb/ros2_ws/install/pipeline_nodes/lib/python3.10/site-packages/pipeline_nodes-1.0.0-py3.10.egg-info\n'}
+[2.719991] (pipeline_nodes) StdoutLine: {'line': b'running install_scripts\n'}
+[2.764595] (pipeline_nodes) StdoutLine: {'line': b'Installing camera_info_node script to /home/rmb/ros2_ws/install/pipeline_nodes/lib/pipeline_nodes\n'}
+[2.765059] (pipeline_nodes) StdoutLine: {'line': b'Installing capture_node script to /home/rmb/ros2_ws/install/pipeline_nodes/lib/pipeline_nodes\n'}
+[2.765283] (pipeline_nodes) StdoutLine: {'line': b'Installing compositor_node script to /home/rmb/ros2_ws/install/pipeline_nodes/lib/pipeline_nodes\n'}
+[2.765491] (pipeline_nodes) StdoutLine: {'line': b'Installing dashboard_node script to /home/rmb/ros2_ws/install/pipeline_nodes/lib/pipeline_nodes\n'}
+[2.765732] (pipeline_nodes) StdoutLine: {'line': b'Installing depth_node script to /home/rmb/ros2_ws/install/pipeline_nodes/lib/pipeline_nodes\n'}
+[2.766171] (pipeline_nodes) StdoutLine: {'line': b'Installing gps_node script to /home/rmb/ros2_ws/install/pipeline_nodes/lib/pipeline_nodes\n'}
+[2.766469] (pipeline_nodes) StdoutLine: {'line': b'Installing oak_node script to /home/rmb/ros2_ws/install/pipeline_nodes/lib/pipeline_nodes\n'}
+[2.766724] (pipeline_nodes) StdoutLine: {'line': b'Installing odm_node script to /home/rmb/ros2_ws/install/pipeline_nodes/lib/pipeline_nodes\n'}
+[2.767003] (pipeline_nodes) StdoutLine: {'line': b'Installing pointcloud_node script to /home/rmb/ros2_ws/install/pipeline_nodes/lib/pipeline_nodes\n'}
+[2.767187] (pipeline_nodes) StdoutLine: {'line': b'Installing power_node script to /home/rmb/ros2_ws/install/pipeline_nodes/lib/pipeline_nodes\n'}
+[2.767354] (pipeline_nodes) StdoutLine: {'line': b'Installing qc_node script to /home/rmb/ros2_ws/install/pipeline_nodes/lib/pipeline_nodes\n'}
+[2.767494] (pipeline_nodes) StdoutLine: {'line': b'Installing rtsp_server_node script to /home/rmb/ros2_ws/install/pipeline_nodes/lib/pipeline_nodes\n'}
+[2.767662] (pipeline_nodes) StdoutLine: {'line': b'Installing thermal_node script to /home/rmb/ros2_ws/install/pipeline_nodes/lib/pipeline_nodes\n'}
+[2.767792] (pipeline_nodes) StdoutLine: {'line': b'Installing thermal_simulator script to /home/rmb/ros2_ws/install/pipeline_nodes/lib/pipeline_nodes\n'}
+[2.767916] (pipeline_nodes) StdoutLine: {'line': b'Installing yolo_node script to /home/rmb/ros2_ws/install/pipeline_nodes/lib/pipeline_nodes\n'}
+[2.768828] (pipeline_nodes) StdoutLine: {'line': b"writing list of installed files to '/home/rmb/ros2_ws/build/pipeline_nodes/install.log'\n"}
+[2.817472] (-) TimerEvent: {}
+[2.850010] (pipeline_nodes) CommandEnded: {'returncode': 0}
+[2.892549] (pipeline_nodes) JobEnded: {'identifier': 'pipeline_nodes', 'rc': 0}
+[2.894748] (-) EventReactorShutdown: {}

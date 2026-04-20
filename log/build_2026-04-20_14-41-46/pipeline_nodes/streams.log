@@ -1,0 +1,107 @@
+[1.995s] Invoking command in '/home/rmb/ros2_ws/src/pipeline_nodes': PYTHONPATH=/home/rmb/ros2_ws/build/pipeline_nodes/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/rmb/ros2_ws/install/pipeline_nodes/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/pipeline_nodes build --build-base /home/rmb/ros2_ws/build/pipeline_nodes/build install --record /home/rmb/ros2_ws/build/pipeline_nodes/install.log --single-version-externally-managed install_data
+[2.648s] running egg_info
+[2.648s] creating ../../build/pipeline_nodes/pipeline_nodes.egg-info
+[2.649s] writing ../../build/pipeline_nodes/pipeline_nodes.egg-info/PKG-INFO
+[2.650s] writing dependency_links to ../../build/pipeline_nodes/pipeline_nodes.egg-info/dependency_links.txt
+[2.651s] writing entry points to ../../build/pipeline_nodes/pipeline_nodes.egg-info/entry_points.txt
+[2.651s] writing requirements to ../../build/pipeline_nodes/pipeline_nodes.egg-info/requires.txt
+[2.652s] writing top-level names to ../../build/pipeline_nodes/pipeline_nodes.egg-info/top_level.txt
+[2.652s] writing manifest file '../../build/pipeline_nodes/pipeline_nodes.egg-info/SOURCES.txt'
+[2.656s] reading manifest file '../../build/pipeline_nodes/pipeline_nodes.egg-info/SOURCES.txt'
+[2.658s] writing manifest file '../../build/pipeline_nodes/pipeline_nodes.egg-info/SOURCES.txt'
+[2.658s] running build
+[2.658s] running build_py
+[2.659s] creating /home/rmb/ros2_ws/build/pipeline_nodes/build
+[2.659s] creating /home/rmb/ros2_ws/build/pipeline_nodes/build/lib
+[2.659s] creating /home/rmb/ros2_ws/build/pipeline_nodes/build/lib/pipeline_nodes
+[2.659s] copying pipeline_nodes/qc_node.py -> /home/rmb/ros2_ws/build/pipeline_nodes/build/lib/pipeline_nodes
+[2.660s] copying pipeline_nodes/__init__.py -> /home/rmb/ros2_ws/build/pipeline_nodes/build/lib/pipeline_nodes
+[2.660s] copying pipeline_nodes/pointcloud_node.py -> /home/rmb/ros2_ws/build/pipeline_nodes/build/lib/pipeline_nodes
+[2.660s] copying pipeline_nodes/rtsp_server_node.py -> /home/rmb/ros2_ws/build/pipeline_nodes/build/lib/pipeline_nodes
+[2.661s] copying pipeline_nodes/thermal_node.py -> /home/rmb/ros2_ws/build/pipeline_nodes/build/lib/pipeline_nodes
+[2.661s] copying pipeline_nodes/odm_node.py -> /home/rmb/ros2_ws/build/pipeline_nodes/build/lib/pipeline_nodes
+[2.661s] copying pipeline_nodes/thermal_simulator.py -> /home/rmb/ros2_ws/build/pipeline_nodes/build/lib/pipeline_nodes
+[2.661s] copying pipeline_nodes/dashboard_node.py -> /home/rmb/ros2_ws/build/pipeline_nodes/build/lib/pipeline_nodes
+[2.662s] copying pipeline_nodes/gps_node.py -> /home/rmb/ros2_ws/build/pipeline_nodes/build/lib/pipeline_nodes
+[2.662s] copying pipeline_nodes/compositor_node.py -> /home/rmb/ros2_ws/build/pipeline_nodes/build/lib/pipeline_nodes
+[2.662s] copying pipeline_nodes/oak_node.py -> /home/rmb/ros2_ws/build/pipeline_nodes/build/lib/pipeline_nodes
+[2.662s] copying pipeline_nodes/camera_info_node.py -> /home/rmb/ros2_ws/build/pipeline_nodes/build/lib/pipeline_nodes
+[2.663s] copying pipeline_nodes/yolo_node.py -> /home/rmb/ros2_ws/build/pipeline_nodes/build/lib/pipeline_nodes
+[2.663s] copying pipeline_nodes/depth_node.py -> /home/rmb/ros2_ws/build/pipeline_nodes/build/lib/pipeline_nodes
+[2.663s] copying pipeline_nodes/power_node.py -> /home/rmb/ros2_ws/build/pipeline_nodes/build/lib/pipeline_nodes
+[2.663s] copying pipeline_nodes/capture_node.py -> /home/rmb/ros2_ws/build/pipeline_nodes/build/lib/pipeline_nodes
+[2.664s] running install
+[2.665s] running install_lib
+[2.668s] creating /home/rmb/ros2_ws/install/pipeline_nodes/lib/python3.10/site-packages/pipeline_nodes
+[2.668s] copying /home/rmb/ros2_ws/build/pipeline_nodes/build/lib/pipeline_nodes/qc_node.py -> /home/rmb/ros2_ws/install/pipeline_nodes/lib/python3.10/site-packages/pipeline_nodes
+[2.668s] copying /home/rmb/ros2_ws/build/pipeline_nodes/build/lib/pipeline_nodes/__init__.py -> /home/rmb/ros2_ws/install/pipeline_nodes/lib/python3.10/site-packages/pipeline_nodes
+[2.670s] copying /home/rmb/ros2_ws/build/pipeline_nodes/build/lib/pipeline_nodes/pointcloud_node.py -> /home/rmb/ros2_ws/install/pipeline_nodes/lib/python3.10/site-packages/pipeline_nodes
+[2.670s] copying /home/rmb/ros2_ws/build/pipeline_nodes/build/lib/pipeline_nodes/rtsp_server_node.py -> /home/rmb/ros2_ws/install/pipeline_nodes/lib/python3.10/site-packages/pipeline_nodes
+[2.670s] copying /home/rmb/ros2_ws/build/pipeline_nodes/build/lib/pipeline_nodes/thermal_node.py -> /home/rmb/ros2_ws/install/pipeline_nodes/lib/python3.10/site-packages/pipeline_nodes
+[2.670s] copying /home/rmb/ros2_ws/build/pipeline_nodes/build/lib/pipeline_nodes/odm_node.py -> /home/rmb/ros2_ws/install/pipeline_nodes/lib/python3.10/site-packages/pipeline_nodes
+[2.671s] copying /home/rmb/ros2_ws/build/pipeline_nodes/build/lib/pipeline_nodes/thermal_simulator.py -> /home/rmb/ros2_ws/install/pipeline_nodes/lib/python3.10/site-packages/pipeline_nodes
+[2.671s] copying /home/rmb/ros2_ws/build/pipeline_nodes/build/lib/pipeline_nodes/dashboard_node.py -> /home/rmb/ros2_ws/install/pipeline_nodes/lib/python3.10/site-packages/pipeline_nodes
+[2.671s] copying /home/rmb/ros2_ws/build/pipeline_nodes/build/lib/pipeline_nodes/gps_node.py -> /home/rmb/ros2_ws/install/pipeline_nodes/lib/python3.10/site-packages/pipeline_nodes
+[2.671s] copying /home/rmb/ros2_ws/build/pipeline_nodes/build/lib/pipeline_nodes/compositor_node.py -> /home/rmb/ros2_ws/install/pipeline_nodes/lib/python3.10/site-packages/pipeline_nodes
+[2.672s] copying /home/rmb/ros2_ws/build/pipeline_nodes/build/lib/pipeline_nodes/oak_node.py -> /home/rmb/ros2_ws/install/pipeline_nodes/lib/python3.10/site-packages/pipeline_nodes
+[2.672s] copying /home/rmb/ros2_ws/build/pipeline_nodes/build/lib/pipeline_nodes/camera_info_node.py -> /home/rmb/ros2_ws/install/pipeline_nodes/lib/python3.10/site-packages/pipeline_nodes
+[2.672s] copying /home/rmb/ros2_ws/build/pipeline_nodes/build/lib/pipeline_nodes/yolo_node.py -> /home/rmb/ros2_ws/install/pipeline_nodes/lib/python3.10/site-packages/pipeline_nodes
+[2.672s] copying /home/rmb/ros2_ws/build/pipeline_nodes/build/lib/pipeline_nodes/depth_node.py -> /home/rmb/ros2_ws/install/pipeline_nodes/lib/python3.10/site-packages/pipeline_nodes
+[2.672s] copying /home/rmb/ros2_ws/build/pipeline_nodes/build/lib/pipeline_nodes/power_node.py -> /home/rmb/ros2_ws/install/pipeline_nodes/lib/python3.10/site-packages/pipeline_nodes
+[2.672s] copying /home/rmb/ros2_ws/build/pipeline_nodes/build/lib/pipeline_nodes/capture_node.py -> /home/rmb/ros2_ws/install/pipeline_nodes/lib/python3.10/site-packages/pipeline_nodes
+[2.673s] byte-compiling /home/rmb/ros2_ws/install/pipeline_nodes/lib/python3.10/site-packages/pipeline_nodes/qc_node.py to qc_node.cpython-310.pyc
+[2.675s] byte-compiling /home/rmb/ros2_ws/install/pipeline_nodes/lib/python3.10/site-packages/pipeline_nodes/__init__.py to __init__.cpython-310.pyc
+[2.676s] byte-compiling /home/rmb/ros2_ws/install/pipeline_nodes/lib/python3.10/site-packages/pipeline_nodes/pointcloud_node.py to pointcloud_node.cpython-310.pyc
+[2.678s] byte-compiling /home/rmb/ros2_ws/install/pipeline_nodes/lib/python3.10/site-packages/pipeline_nodes/rtsp_server_node.py to rtsp_server_node.cpython-310.pyc
+[2.681s] byte-compiling /home/rmb/ros2_ws/install/pipeline_nodes/lib/python3.10/site-packages/pipeline_nodes/thermal_node.py to thermal_node.cpython-310.pyc
+[2.683s] byte-compiling /home/rmb/ros2_ws/install/pipeline_nodes/lib/python3.10/site-packages/pipeline_nodes/odm_node.py to odm_node.cpython-310.pyc
+[2.684s] byte-compiling /home/rmb/ros2_ws/install/pipeline_nodes/lib/python3.10/site-packages/pipeline_nodes/thermal_simulator.py to thermal_simulator.cpython-310.pyc
+[2.686s] byte-compiling /home/rmb/ros2_ws/install/pipeline_nodes/lib/python3.10/site-packages/pipeline_nodes/dashboard_node.py to dashboard_node.cpython-310.pyc
+[2.690s] byte-compiling /home/rmb/ros2_ws/install/pipeline_nodes/lib/python3.10/site-packages/pipeline_nodes/gps_node.py to gps_node.cpython-310.pyc
+[2.692s] byte-compiling /home/rmb/ros2_ws/install/pipeline_nodes/lib/python3.10/site-packages/pipeline_nodes/compositor_node.py to compositor_node.cpython-310.pyc
+[2.694s] byte-compiling /home/rmb/ros2_ws/install/pipeline_nodes/lib/python3.10/site-packages/pipeline_nodes/oak_node.py to oak_node.cpython-310.pyc
+[2.698s] byte-compiling /home/rmb/ros2_ws/install/pipeline_nodes/lib/python3.10/site-packages/pipeline_nodes/camera_info_node.py to camera_info_node.cpython-310.pyc
+[2.700s] byte-compiling /home/rmb/ros2_ws/install/pipeline_nodes/lib/python3.10/site-packages/pipeline_nodes/yolo_node.py to yolo_node.cpython-310.pyc
+[2.703s] byte-compiling /home/rmb/ros2_ws/install/pipeline_nodes/lib/python3.10/site-packages/pipeline_nodes/depth_node.py to depth_node.cpython-310.pyc
+[2.703s] byte-compiling /home/rmb/ros2_ws/install/pipeline_nodes/lib/python3.10/site-packages/pipeline_nodes/power_node.py to power_node.cpython-310.pyc
+[2.704s] byte-compiling /home/rmb/ros2_ws/install/pipeline_nodes/lib/python3.10/site-packages/pipeline_nodes/capture_node.py to capture_node.cpython-310.pyc
+[2.707s] running install_data
+[2.707s] creating /home/rmb/ros2_ws/install/pipeline_nodes/share/ament_index
+[2.707s] creating /home/rmb/ros2_ws/install/pipeline_nodes/share/ament_index/resource_index
+[2.707s] creating /home/rmb/ros2_ws/install/pipeline_nodes/share/ament_index/resource_index/packages
+[2.708s] copying resource/pipeline_nodes -> /home/rmb/ros2_ws/install/pipeline_nodes/share/ament_index/resource_index/packages
+[2.708s] copying package.xml -> /home/rmb/ros2_ws/install/pipeline_nodes/share/pipeline_nodes
+[2.708s] creating /home/rmb/ros2_ws/install/pipeline_nodes/share/pipeline_nodes/launch
+[2.708s] copying launch/rviz.launch.py -> /home/rmb/ros2_ws/install/pipeline_nodes/share/pipeline_nodes/launch
+[2.709s] copying launch/pipeline_test.launch.py -> /home/rmb/ros2_ws/install/pipeline_nodes/share/pipeline_nodes/launch
+[2.709s] copying launch/rtabmap.launch.py -> /home/rmb/ros2_ws/install/pipeline_nodes/share/pipeline_nodes/launch
+[2.709s] copying launch/pipeline_slam.launch.py -> /home/rmb/ros2_ws/install/pipeline_nodes/share/pipeline_nodes/launch
+[2.709s] copying launch/slam_lite.launch.py -> /home/rmb/ros2_ws/install/pipeline_nodes/share/pipeline_nodes/launch
+[2.709s] copying launch/pipeline_oak.launch.py -> /home/rmb/ros2_ws/install/pipeline_nodes/share/pipeline_nodes/launch
+[2.710s] copying launch/slam.launch.py -> /home/rmb/ros2_ws/install/pipeline_nodes/share/pipeline_nodes/launch
+[2.710s] copying launch/rviz_slam.launch.py -> /home/rmb/ros2_ws/install/pipeline_nodes/share/pipeline_nodes/launch
+[2.710s] copying launch/pipeline.launch.py -> /home/rmb/ros2_ws/install/pipeline_nodes/share/pipeline_nodes/launch
+[2.710s] creating /home/rmb/ros2_ws/install/pipeline_nodes/share/pipeline_nodes/config
+[2.711s] creating /home/rmb/ros2_ws/install/pipeline_nodes/share/pipeline_nodes/rviz
+[2.711s] copying rviz/slam.rviz -> /home/rmb/ros2_ws/install/pipeline_nodes/share/pipeline_nodes/rviz
+[2.711s] copying rviz/pipeline.rviz -> /home/rmb/ros2_ws/install/pipeline_nodes/share/pipeline_nodes/rviz
+[2.711s] running install_egg_info
+[2.716s] Copying ../../build/pipeline_nodes/pipeline_nodes.egg-info to /home/rmb/ros2_ws/install/pipeline_nodes/lib/python3.10/site-packages/pipeline_nodes-1.0.0-py3.10.egg-info
+[2.718s] running install_scripts
+[2.763s] Installing camera_info_node script to /home/rmb/ros2_ws/install/pipeline_nodes/lib/pipeline_nodes
+[2.763s] Installing capture_node script to /home/rmb/ros2_ws/install/pipeline_nodes/lib/pipeline_nodes
+[2.763s] Installing compositor_node script to /home/rmb/ros2_ws/install/pipeline_nodes/lib/pipeline_nodes
+[2.764s] Installing dashboard_node script to /home/rmb/ros2_ws/install/pipeline_nodes/lib/pipeline_nodes
+[2.764s] Installing depth_node script to /home/rmb/ros2_ws/install/pipeline_nodes/lib/pipeline_nodes
+[2.764s] Installing gps_node script to /home/rmb/ros2_ws/install/pipeline_nodes/lib/pipeline_nodes
+[2.765s] Installing oak_node script to /home/rmb/ros2_ws/install/pipeline_nodes/lib/pipeline_nodes
+[2.765s] Installing odm_node script to /home/rmb/ros2_ws/install/pipeline_nodes/lib/pipeline_nodes
+[2.765s] Installing pointcloud_node script to /home/rmb/ros2_ws/install/pipeline_nodes/lib/pipeline_nodes
+[2.765s] Installing power_node script to /home/rmb/ros2_ws/install/pipeline_nodes/lib/pipeline_nodes
+[2.765s] Installing qc_node script to /home/rmb/ros2_ws/install/pipeline_nodes/lib/pipeline_nodes
+[2.766s] Installing rtsp_server_node script to /home/rmb/ros2_ws/install/pipeline_nodes/lib/pipeline_nodes
+[2.766s] Installing thermal_node script to /home/rmb/ros2_ws/install/pipeline_nodes/lib/pipeline_nodes
+[2.766s] Installing thermal_simulator script to /home/rmb/ros2_ws/install/pipeline_nodes/lib/pipeline_nodes
+[2.766s] Installing yolo_node script to /home/rmb/ros2_ws/install/pipeline_nodes/lib/pipeline_nodes
+[2.767s] writing list of installed files to '/home/rmb/ros2_ws/build/pipeline_nodes/install.log'
+[2.849s] Invoked command in '/home/rmb/ros2_ws/src/pipeline_nodes' returned '0': PYTHONPATH=/home/rmb/ros2_ws/build/pipeline_nodes/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/rmb/ros2_ws/install/pipeline_nodes/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/pipeline_nodes build --build-base /home/rmb/ros2_ws/build/pipeline_nodes/build install --record /home/rmb/ros2_ws/build/pipeline_nodes/install.log --single-version-externally-managed install_data
